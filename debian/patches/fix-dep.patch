@@ -1,0 +1,24 @@
+From: Sophie Brun <sophie@offensive-security.com>
+Date: Wed, 19 Jul 2023 12:08:57 +0200
+Subject: fix name in setup.py
+
+use pycryptodomex, package exists in Kali.
+We need to change the setup.py because pkg_resources is looking for
+pycryptodome.
+---
+ setup.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/setup.py b/setup.py
+index 52adb54..e3409c6 100644
+--- a/setup.py
++++ b/setup.py
+@@ -24,7 +24,7 @@ setup(
+         "requests_ntlm",
+         'winacl; platform_system=="Windows"',
+         'wmi; platform_system=="Windows"',
+-        "pycryptodome",
++        "pycryptodomex",
+         "unicrypto"
+     ],
+     packages=[

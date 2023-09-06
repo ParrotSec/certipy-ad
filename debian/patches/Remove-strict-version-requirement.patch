@@ -1,0 +1,29 @@
+From: Sophie Brun <sophie@offensive-security.com>
+Date: Wed, 19 Jul 2023 11:59:45 +0200
+Subject: Remove strict version requirement
+
+In kali we don't support strict version requirement. The generated dep
+will be python3-pyasn1 (= 0.4.8) but it can't be satisfied because of the
+Debian version suffix: version is 0.4.8-*
+Downgrade minimal required version of cryptography.
+---
+ setup.py | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/setup.py b/setup.py
+index f9fdeca..52adb54 100644
+--- a/setup.py
++++ b/setup.py
+@@ -13,10 +13,10 @@ setup(
+     long_description_content_type="text/markdown",
+     install_requires=[
+         "asn1crypto",
+-        "cryptography>=39.0",
++        "cryptography>=38.0",
+         "impacket",
+         "ldap3",
+-        "pyasn1==0.4.8",
++        "pyasn1>=0.4.8",
+         "dnspython",
+         "dsinternals",
+         "pyopenssl>=23.0.0",
