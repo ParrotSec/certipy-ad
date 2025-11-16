@@ -1,21 +1,27 @@
-From: Joseph O'Gorman <gamb1t@kali.org>
-Date: Thu, 2 Jun 2022 14:17:08 -0400
-Subject: Change name to certipy-ad
-
+Description: Change name to certipy-ad
+ There's already a package that installs "certipy" (python3-certipy), so to avoid conflicts we change the name of the package.
+Author: Maysec <maycon.cmoreira@protonmail.com>
 ---
- setup.py | 2 +-
- 1 file changed, 1 insertion(+), 1 deletion(-)
-
-diff --git a/setup.py b/setup.py
-index b44e8b2..f9fdeca 100644
---- a/setup.py
-+++ b/setup.py
-@@ -35,7 +35,7 @@ setup(
-         "certipy.lib.sspi",
-     ],
-     entry_points={
--        "console_scripts": ["certipy=certipy.entry:main"],
-+        "console_scripts": ["certipy-ad=certipy.entry:main"],
-     },
-     description="Active Directory Certificate Services enumeration and abuse",
- )
+This patch header follows DEP-3: http://dep.debian.net/deps/dep3/
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -36,7 +36,7 @@
+ "Bug Tracker" = "https://github.com/ly4k/Certipy/issues"
+ 
+ [project.scripts]
+-certipy = "certipy.entry:main"
++certipy-ad = "certipy.entry:main"
+ 
+ [tool.setuptools]
+ packages = [
+--- a/Certipy.spec
++++ b/Certipy.spec
+@@ -28,7 +28,7 @@
+     a.zipfiles,
+     a.datas,
+     [],
+-    name='Certipy',
++    name='certipy-ad',
+     debug=False,
+     bootloader_ignore_signals=False,
+     strip=False,

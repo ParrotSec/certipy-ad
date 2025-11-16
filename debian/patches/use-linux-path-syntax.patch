@@ -1,0 +1,16 @@
+Description: Use forward slashes instead of backslashes
+ The current syntax is exclusively for windows.
+Author: Maysec <maycon.cmoreira@protonmail.com>
+---
+This patch header follows DEP-3: http://dep.debian.net/deps/dep3/
+--- a/Certipy.spec
++++ b/Certipy.spec
+@@ -5,7 +5,7 @@
+ 
+ 
+ a = Analysis(
+-    ['certipy\\entry.py'],
++    ['certipy/entry.py'],
+     pathex=[],
+     binaries=[],
+     datas=[],

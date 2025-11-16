@@ -1,3 +1,12 @@
+certipy-ad (5.0.3-0parrot1) lory-updates; urgency=medium
+
+  * New upstream version 5.0.3
+  * Build a python executable instead of installing it as a python module
+    (avoid conflicts with python3-certipy)
+  * Modernize package by removing/replacing old patches, add build deps, etc.
+
+ -- Maysec <155771205+MaycoSec@users.noreply.github.com>  Sat, 15 Nov 2025 18:04:23 -0400
+
 certipy-ad (4.7.0-0parrot1) lory; urgency=medium
 
   * Rebuild for Parrot 6.0.
