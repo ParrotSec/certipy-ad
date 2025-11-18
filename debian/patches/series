@@ -1,3 +1,3 @@
+Remove-strict-python-version.patch
 Change-name-to-certipy-ad.patch
-Remove-strict-version-requirement.patch
-fix-dep.patch
+use-linux-path-syntax.patch
