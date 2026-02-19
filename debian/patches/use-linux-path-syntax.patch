@@ -5,12 +5,12 @@ Author: Maysec <maycon.cmoreira@protonmail.com>
 This patch header follows DEP-3: http://dep.debian.net/deps/dep3/
 --- a/Certipy.spec
 +++ b/Certipy.spec
-@@ -5,7 +5,7 @@
- 
+@@ -31,7 +31,7 @@
+         print(f"Could not collect all from {package}: {e}")
  
  a = Analysis(
 -    ['certipy\\entry.py'],
 +    ['certipy/entry.py'],
      pathex=[],
-     binaries=[],
-     datas=[],
+     binaries=binaries,
+     datas=datas,
