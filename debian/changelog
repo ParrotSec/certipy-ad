@@ -1,3 +1,19 @@
+certipy-ad (5.0.4-0parrot2) echo-updates; urgency=medium
+
+  * Update standards to 4.7.0 in d/control
+  * Remove deprecated "superfluous pattern" in d/copyright
+
+ -- Maysec <maycon.cmoreira@protonmail.com>  Thu, 19 Feb 2026 21:54:11 +0000
+
+certipy-ad (5.0.4-0parrot1) echo-updates; urgency=medium
+
+  * New upstream version 5.0.4
+  * Remove deprecated build dependency
+  * Add maysec to uploaders
+  * Refresh "use-linux-path-syntax.patch"
+
+ -- Maysec <maycon.cmoreira@protonmail.com>  Thu, 19 Feb 2026 20:42:08 +0000
+
 certipy-ad (5.0.3-0parrot1) lory-updates; urgency=medium
 
   * New upstream version 5.0.3
