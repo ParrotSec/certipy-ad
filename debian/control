@@ -9,7 +9,8 @@ Build-Depends: debhelper-compat (= 13),
            python3-all,
            python3-setuptools,
            python3-venv,
-           libpython3.13
+           libpython3.13,
+           zlib1g-dev
 Standards-Version: 4.7.0
 Homepage: https://github.com/ly4k/Certipy
 Rules-Requires-Root: no

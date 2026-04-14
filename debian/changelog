@@ -1,3 +1,9 @@
+certipy-ad (5.0.4-0parrot4) echo; urgency=medium
+
+  * Add missing zlib1g-dev build dependency
+
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Tue, 14 Apr 2026 12:44:35 +0200
+
 certipy-ad (5.0.4-0parrot3) echo; urgency=medium
 
   * prepare for release
